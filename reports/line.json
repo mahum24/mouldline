@@ -1,0 +1,592 @@
+{
+  "generated": "2026-12-24T22:52:31",
+  "measured_rates": {
+    "defect_rate": 0.1096,
+    "hand_off_share": 0.49203,
+    "recall_of_defects": 0.9818,
+    "clean_reject_share": 0.02349
+  },
+  "declared": {
+    "cycle_seconds": 20.0,
+    "inspection_seconds": 12.0,
+    "shift_hours": 8.0,
+    "person_recall": 0.95,
+    "person_false_reject": 0.01
+  },
+  "at_declared_settings": {
+    "manual": {
+      "arrangement": "manual",
+      "parts": 1440,
+      "good_shipped": 1271,
+      "defects_shipped": 4,
+      "clean_scrapped": 16,
+      "inspected_by_person": 1440,
+      "inspector_busy_share": 0.6002,
+      "longest_queue": 0,
+      "mean_wait_seconds": 0.0,
+      "parts_per_hour": 158.88
+    },
+    "automatic": {
+      "arrangement": "automatic",
+      "parts": 1440,
+      "good_shipped": 1249,
+      "defects_shipped": 1,
+      "clean_scrapped": 38,
+      "inspected_by_person": 0,
+      "inspector_busy_share": 0.0,
+      "longest_queue": 0,
+      "mean_wait_seconds": 0.0,
+      "parts_per_hour": 156.12
+    },
+    "triage": {
+      "arrangement": "triage",
+      "parts": 1440,
+      "good_shipped": 1267,
+      "defects_shipped": 4,
+      "clean_scrapped": 20,
+      "inspected_by_person": 752,
+      "inspector_busy_share": 0.3141,
+      "longest_queue": 0,
+      "mean_wait_seconds": 0.0,
+      "parts_per_hour": 158.38
+    }
+  },
+  "by_cycle_seconds": {
+    "6": {
+      "manual": {
+        "arrangement": "manual",
+        "parts": 4800,
+        "good_shipped": 4230,
+        "defects_shipped": 30,
+        "clean_scrapped": 31,
+        "inspected_by_person": 4800,
+        "inspector_busy_share": 1.0,
+        "longest_queue": 2399,
+        "mean_wait_seconds": 14397.0,
+        "parts_per_hour": 528.75
+      },
+      "automatic": {
+        "arrangement": "automatic",
+        "parts": 4800,
+        "good_shipped": 4169,
+        "defects_shipped": 6,
+        "clean_scrapped": 92,
+        "inspected_by_person": 0,
+        "inspector_busy_share": 0.0,
+        "longest_queue": 0,
+        "mean_wait_seconds": 0.0,
+        "parts_per_hour": 521.12
+      },
+      "triage": {
+        "arrangement": "triage",
+        "parts": 4800,
+        "good_shipped": 4187,
+        "defects_shipped": 21,
+        "clean_scrapped": 74,
+        "inspected_by_person": 2346,
+        "inspector_busy_share": 0.9747,
+        "longest_queue": 28,
+        "mean_wait_seconds": 107.9,
+        "parts_per_hour": 523.38
+      }
+    },
+    "8": {
+      "manual": {
+        "arrangement": "manual",
+        "parts": 3600,
+        "good_shipped": 3173,
+        "defects_shipped": 21,
+        "clean_scrapped": 29,
+        "inspected_by_person": 3600,
+        "inspector_busy_share": 1.0,
+        "longest_queue": 1199,
+        "mean_wait_seconds": 7198.0,
+        "parts_per_hour": 396.62
+      },
+      "automatic": {
+        "arrangement": "automatic",
+        "parts": 3600,
+        "good_shipped": 3132,
+        "defects_shipped": 8,
+        "clean_scrapped": 70,
+        "inspected_by_person": 0,
+        "inspector_busy_share": 0.0,
+        "longest_queue": 0,
+        "mean_wait_seconds": 0.0,
+        "parts_per_hour": 391.5
+      },
+      "triage": {
+        "arrangement": "triage",
+        "parts": 3600,
+        "good_shipped": 3154,
+        "defects_shipped": 8,
+        "clean_scrapped": 48,
+        "inspected_by_person": 1746,
+        "inspector_busy_share": 0.7276,
+        "longest_queue": 3,
+        "mean_wait_seconds": 6.1,
+        "parts_per_hour": 394.25
+      }
+    },
+    "10": {
+      "manual": {
+        "arrangement": "manual",
+        "parts": 2880,
+        "good_shipped": 2531,
+        "defects_shipped": 20,
+        "clean_scrapped": 23,
+        "inspected_by_person": 2880,
+        "inspector_busy_share": 1.0,
+        "longest_queue": 479,
+        "mean_wait_seconds": 2879.0,
+        "parts_per_hour": 316.38
+      },
+      "automatic": {
+        "arrangement": "automatic",
+        "parts": 2880,
+        "good_shipped": 2493,
+        "defects_shipped": 8,
+        "clean_scrapped": 61,
+        "inspected_by_person": 0,
+        "inspector_busy_share": 0.0,
+        "longest_queue": 0,
+        "mean_wait_seconds": 0.0,
+        "parts_per_hour": 311.62
+      },
+      "triage": {
+        "arrangement": "triage",
+        "parts": 2880,
+        "good_shipped": 2518,
+        "defects_shipped": 9,
+        "clean_scrapped": 36,
+        "inspected_by_person": 1428,
+        "inspector_busy_share": 0.596,
+        "longest_queue": 1,
+        "mean_wait_seconds": 2.0,
+        "parts_per_hour": 314.75
+      }
+    },
+    "12": {
+      "manual": {
+        "arrangement": "manual",
+        "parts": 2400,
+        "good_shipped": 2108,
+        "defects_shipped": 8,
+        "clean_scrapped": 19,
+        "inspected_by_person": 2400,
+        "inspector_busy_share": 1.0,
+        "longest_queue": 0,
+        "mean_wait_seconds": 0.0,
+        "parts_per_hour": 263.5
+      },
+      "automatic": {
+        "arrangement": "automatic",
+        "parts": 2400,
+        "good_shipped": 2079,
+        "defects_shipped": 2,
+        "clean_scrapped": 48,
+        "inspected_by_person": 0,
+        "inspector_busy_share": 0.0,
+        "longest_queue": 0,
+        "mean_wait_seconds": 0.0,
+        "parts_per_hour": 259.88
+      },
+      "triage": {
+        "arrangement": "triage",
+        "parts": 2400,
+        "good_shipped": 2095,
+        "defects_shipped": 11,
+        "clean_scrapped": 32,
+        "inspected_by_person": 1191,
+        "inspector_busy_share": 0.4963,
+        "longest_queue": 0,
+        "mean_wait_seconds": 0.0,
+        "parts_per_hour": 261.88
+      }
+    },
+    "15": {
+      "manual": {
+        "arrangement": "manual",
+        "parts": 1920,
+        "good_shipped": 1696,
+        "defects_shipped": 9,
+        "clean_scrapped": 15,
+        "inspected_by_person": 1920,
+        "inspector_busy_share": 0.8001,
+        "longest_queue": 0,
+        "mean_wait_seconds": 0.0,
+        "parts_per_hour": 212.0
+      },
+      "automatic": {
+        "arrangement": "automatic",
+        "parts": 1920,
+        "good_shipped": 1670,
+        "defects_shipped": 5,
+        "clean_scrapped": 41,
+        "inspected_by_person": 0,
+        "inspector_busy_share": 0.0,
+        "longest_queue": 0,
+        "mean_wait_seconds": 0.0,
+        "parts_per_hour": 208.75
+      },
+      "triage": {
+        "arrangement": "triage",
+        "parts": 1920,
+        "good_shipped": 1688,
+        "defects_shipped": 6,
+        "clean_scrapped": 23,
+        "inspected_by_person": 965,
+        "inspector_busy_share": 0.4023,
+        "longest_queue": 0,
+        "mean_wait_seconds": 0.0,
+        "parts_per_hour": 211.0
+      }
+    },
+    "20": {
+      "manual": {
+        "arrangement": "manual",
+        "parts": 1440,
+        "good_shipped": 1271,
+        "defects_shipped": 4,
+        "clean_scrapped": 16,
+        "inspected_by_person": 1440,
+        "inspector_busy_share": 0.6002,
+        "longest_queue": 0,
+        "mean_wait_seconds": 0.0,
+        "parts_per_hour": 158.88
+      },
+      "automatic": {
+        "arrangement": "automatic",
+        "parts": 1440,
+        "good_shipped": 1249,
+        "defects_shipped": 1,
+        "clean_scrapped": 38,
+        "inspected_by_person": 0,
+        "inspector_busy_share": 0.0,
+        "longest_queue": 0,
+        "mean_wait_seconds": 0.0,
+        "parts_per_hour": 156.12
+      },
+      "triage": {
+        "arrangement": "triage",
+        "parts": 1440,
+        "good_shipped": 1267,
+        "defects_shipped": 4,
+        "clean_scrapped": 20,
+        "inspected_by_person": 752,
+        "inspector_busy_share": 0.3141,
+        "longest_queue": 0,
+        "mean_wait_seconds": 0.0,
+        "parts_per_hour": 158.38
+      }
+    },
+    "30": {
+      "manual": {
+        "arrangement": "manual",
+        "parts": 960,
+        "good_shipped": 856,
+        "defects_shipped": 5,
+        "clean_scrapped": 15,
+        "inspected_by_person": 960,
+        "inspector_busy_share": 0.4003,
+        "longest_queue": 0,
+        "mean_wait_seconds": 0.0,
+        "parts_per_hour": 107.0
+      },
+      "automatic": {
+        "arrangement": "automatic",
+        "parts": 960,
+        "good_shipped": 842,
+        "defects_shipped": 2,
+        "clean_scrapped": 29,
+        "inspected_by_person": 0,
+        "inspector_busy_share": 0.0,
+        "longest_queue": 0,
+        "mean_wait_seconds": 0.0,
+        "parts_per_hour": 105.25
+      },
+      "triage": {
+        "arrangement": "triage",
+        "parts": 960,
+        "good_shipped": 852,
+        "defects_shipped": 1,
+        "clean_scrapped": 19,
+        "inspected_by_person": 501,
+        "inspector_busy_share": 0.2093,
+        "longest_queue": 0,
+        "mean_wait_seconds": 0.0,
+        "parts_per_hour": 106.5
+      }
+    }
+  },
+  "by_inspectors_at_8s_cycle": {
+    "1": {
+      "manual": {
+        "arrangement": "manual",
+        "parts": 3600,
+        "good_shipped": 3173,
+        "defects_shipped": 21,
+        "clean_scrapped": 29,
+        "inspected_by_person": 3600,
+        "inspector_busy_share": 1.0,
+        "longest_queue": 1199,
+        "mean_wait_seconds": 7198.0,
+        "parts_per_hour": 396.62
+      },
+      "automatic": {
+        "arrangement": "automatic",
+        "parts": 3600,
+        "good_shipped": 3132,
+        "defects_shipped": 8,
+        "clean_scrapped": 70,
+        "inspected_by_person": 0,
+        "inspector_busy_share": 0.0,
+        "longest_queue": 0,
+        "mean_wait_seconds": 0.0,
+        "parts_per_hour": 391.5
+      },
+      "triage": {
+        "arrangement": "triage",
+        "parts": 3600,
+        "good_shipped": 3154,
+        "defects_shipped": 8,
+        "clean_scrapped": 48,
+        "inspected_by_person": 1746,
+        "inspector_busy_share": 0.7276,
+        "longest_queue": 3,
+        "mean_wait_seconds": 6.1,
+        "parts_per_hour": 394.25
+      }
+    },
+    "2": {
+      "manual": {
+        "arrangement": "manual",
+        "parts": 3600,
+        "good_shipped": 3173,
+        "defects_shipped": 21,
+        "clean_scrapped": 29,
+        "inspected_by_person": 3600,
+        "inspector_busy_share": 0.7499,
+        "longest_queue": 0,
+        "mean_wait_seconds": 0.0,
+        "parts_per_hour": 396.62
+      },
+      "automatic": {
+        "arrangement": "automatic",
+        "parts": 3600,
+        "good_shipped": 3132,
+        "defects_shipped": 8,
+        "clean_scrapped": 70,
+        "inspected_by_person": 0,
+        "inspector_busy_share": 0.0,
+        "longest_queue": 0,
+        "mean_wait_seconds": 0.0,
+        "parts_per_hour": 391.5
+      },
+      "triage": {
+        "arrangement": "triage",
+        "parts": 3600,
+        "good_shipped": 3154,
+        "defects_shipped": 8,
+        "clean_scrapped": 48,
+        "inspected_by_person": 1746,
+        "inspector_busy_share": 0.3638,
+        "longest_queue": 0,
+        "mean_wait_seconds": 0.0,
+        "parts_per_hour": 394.25
+      }
+    },
+    "3": {
+      "manual": {
+        "arrangement": "manual",
+        "parts": 3600,
+        "good_shipped": 3173,
+        "defects_shipped": 21,
+        "clean_scrapped": 29,
+        "inspected_by_person": 3600,
+        "inspector_busy_share": 0.4999,
+        "longest_queue": 0,
+        "mean_wait_seconds": 0.0,
+        "parts_per_hour": 396.62
+      },
+      "automatic": {
+        "arrangement": "automatic",
+        "parts": 3600,
+        "good_shipped": 3132,
+        "defects_shipped": 8,
+        "clean_scrapped": 70,
+        "inspected_by_person": 0,
+        "inspector_busy_share": 0.0,
+        "longest_queue": 0,
+        "mean_wait_seconds": 0.0,
+        "parts_per_hour": 391.5
+      },
+      "triage": {
+        "arrangement": "triage",
+        "parts": 3600,
+        "good_shipped": 3154,
+        "defects_shipped": 8,
+        "clean_scrapped": 48,
+        "inspected_by_person": 1746,
+        "inspector_busy_share": 0.2425,
+        "longest_queue": 0,
+        "mean_wait_seconds": 0.0,
+        "parts_per_hour": 394.25
+      }
+    }
+  },
+  "by_person_recall": {
+    "0.8": {
+      "manual": {
+        "arrangement": "manual",
+        "parts": 1440,
+        "good_shipped": 1271,
+        "defects_shipped": 21,
+        "clean_scrapped": 16,
+        "inspected_by_person": 1440,
+        "inspector_busy_share": 0.6002,
+        "longest_queue": 0,
+        "mean_wait_seconds": 0.0,
+        "parts_per_hour": 158.88
+      },
+      "automatic": {
+        "arrangement": "automatic",
+        "parts": 1440,
+        "good_shipped": 1249,
+        "defects_shipped": 1,
+        "clean_scrapped": 38,
+        "inspected_by_person": 0,
+        "inspector_busy_share": 0.0,
+        "longest_queue": 0,
+        "mean_wait_seconds": 0.0,
+        "parts_per_hour": 156.12
+      },
+      "triage": {
+        "arrangement": "triage",
+        "parts": 1440,
+        "good_shipped": 1267,
+        "defects_shipped": 17,
+        "clean_scrapped": 20,
+        "inspected_by_person": 752,
+        "inspector_busy_share": 0.3141,
+        "longest_queue": 0,
+        "mean_wait_seconds": 0.0,
+        "parts_per_hour": 158.38
+      }
+    },
+    "0.9": {
+      "manual": {
+        "arrangement": "manual",
+        "parts": 1440,
+        "good_shipped": 1271,
+        "defects_shipped": 10,
+        "clean_scrapped": 16,
+        "inspected_by_person": 1440,
+        "inspector_busy_share": 0.6002,
+        "longest_queue": 0,
+        "mean_wait_seconds": 0.0,
+        "parts_per_hour": 158.88
+      },
+      "automatic": {
+        "arrangement": "automatic",
+        "parts": 1440,
+        "good_shipped": 1249,
+        "defects_shipped": 1,
+        "clean_scrapped": 38,
+        "inspected_by_person": 0,
+        "inspector_busy_share": 0.0,
+        "longest_queue": 0,
+        "mean_wait_seconds": 0.0,
+        "parts_per_hour": 156.12
+      },
+      "triage": {
+        "arrangement": "triage",
+        "parts": 1440,
+        "good_shipped": 1267,
+        "defects_shipped": 9,
+        "clean_scrapped": 20,
+        "inspected_by_person": 752,
+        "inspector_busy_share": 0.3141,
+        "longest_queue": 0,
+        "mean_wait_seconds": 0.0,
+        "parts_per_hour": 158.38
+      }
+    },
+    "0.95": {
+      "manual": {
+        "arrangement": "manual",
+        "parts": 1440,
+        "good_shipped": 1271,
+        "defects_shipped": 4,
+        "clean_scrapped": 16,
+        "inspected_by_person": 1440,
+        "inspector_busy_share": 0.6002,
+        "longest_queue": 0,
+        "mean_wait_seconds": 0.0,
+        "parts_per_hour": 158.88
+      },
+      "automatic": {
+        "arrangement": "automatic",
+        "parts": 1440,
+        "good_shipped": 1249,
+        "defects_shipped": 1,
+        "clean_scrapped": 38,
+        "inspected_by_person": 0,
+        "inspector_busy_share": 0.0,
+        "longest_queue": 0,
+        "mean_wait_seconds": 0.0,
+        "parts_per_hour": 156.12
+      },
+      "triage": {
+        "arrangement": "triage",
+        "parts": 1440,
+        "good_shipped": 1267,
+        "defects_shipped": 4,
+        "clean_scrapped": 20,
+        "inspected_by_person": 752,
+        "inspector_busy_share": 0.3141,
+        "longest_queue": 0,
+        "mean_wait_seconds": 0.0,
+        "parts_per_hour": 158.38
+      }
+    },
+    "0.99": {
+      "manual": {
+        "arrangement": "manual",
+        "parts": 1440,
+        "good_shipped": 1271,
+        "defects_shipped": 1,
+        "clean_scrapped": 16,
+        "inspected_by_person": 1440,
+        "inspector_busy_share": 0.6002,
+        "longest_queue": 0,
+        "mean_wait_seconds": 0.0,
+        "parts_per_hour": 158.88
+      },
+      "automatic": {
+        "arrangement": "automatic",
+        "parts": 1440,
+        "good_shipped": 1249,
+        "defects_shipped": 1,
+        "clean_scrapped": 38,
+        "inspected_by_person": 0,
+        "inspector_busy_share": 0.0,
+        "longest_queue": 0,
+        "mean_wait_seconds": 0.0,
+        "parts_per_hour": 156.12
+      },
+      "triage": {
+        "arrangement": "triage",
+        "parts": 1440,
+        "good_shipped": 1267,
+        "defects_shipped": 1,
+        "clean_scrapped": 20,
+        "inspected_by_person": 752,
+        "inspector_busy_share": 0.3141,
+        "longest_queue": 0,
+        "mean_wait_seconds": 0.0,
+        "parts_per_hour": 158.38
+      }
+    }
+  }
+}

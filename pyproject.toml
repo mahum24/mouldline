@@ -1,0 +1,12 @@
+[project]
+name = "mouldline"
+version = "1.0.0"
+description = "Vision inspection and sorting for a post-moulding line, and what it does to throughput"
+requires-python = ">=3.10"
+
+[project.scripts]
+mouldline = "mouldline.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
