@@ -91,6 +91,10 @@ lighting, same camera.
 | same surface | 50.8% | 98.2% | 0.49% | 21.2% | 93.6% |
 | second surface | 99.7% | 100.0% | - | 70.8% | 30.6% |
 
+The second surface row is not a good result wearing a disguise. Almost
+everything it decides, it decides by rejecting: it rejected 1,340 parts and
+passed 0, so it catches every defect the way a bin catches every defect.
+
 Scores separate but they overlap: the median defective part scores 1.000
 against 0.538 for a clean one, and 5.0% of defective and clean pairs are the
 wrong way round. That overlap is the reason for a middle band instead of a
@@ -123,10 +127,10 @@ whatever the real line does.
 Measured rates fed in: defect rate 11.0%, handed to a person 49.2%, defects
 caught 98.2%, clean parts rejected 2.35%.
 
-Declared: a part every 20 seconds, 12 seconds to inspect one by hand, a 8 hour
-shift, and a person who catches 95% of defects and wrongly rejects 1% of good
-parts. Treating human inspection as perfect would flatter it and make every
-comparison meaningless.
+Declared: a part every 20 seconds, 12 seconds to inspect one by hand, a shift
+of 8 hours, and a person who catches 95% of defects and wrongly rejects 1% of
+good parts. Treating human inspection as perfect would flatter it and make
+every comparison meaningless.
 
 | arrangement | good parts shipped | defects shipped | good parts scrapped | parts seen by a person | inspector busy |
 | --- | --- | --- | --- | --- | --- |

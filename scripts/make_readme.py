@@ -248,6 +248,11 @@ same part, same lighting, same camera.
 | --- | --- | --- | --- | --- | --- |
 {decisions_table(report)}
 
+The second surface row is not a good result wearing a disguise. Almost
+everything it decides, it decides by rejecting: it rejected
+{second['rejected']:,} parts and passed {second['passed']}, so it catches every
+defect the way a bin catches every defect.
+
 Scores separate but they overlap: the median defective part scores
 {separation.get('median_score_defective', 0):.3f} against
 {separation.get('median_score_clean', 0):.3f} for a clean one, and
@@ -279,8 +284,8 @@ Measured rates fed in: defect rate
 {pct(line['measured_rates']['clean_reject_share'], 2)}.
 
 Declared: a part every {declared['cycle_seconds']:.0f} seconds,
-{declared['inspection_seconds']:.0f} seconds to inspect one by hand, a
-{declared['shift_hours']:.0f} hour shift, and a person who catches
+{declared['inspection_seconds']:.0f} seconds to inspect one by hand, a shift of
+{declared['shift_hours']:.0f} hours, and a person who catches
 {pct(declared['person_recall'], 0)} of defects and wrongly rejects
 {pct(declared['person_false_reject'], 0)} of good parts. Treating human
 inspection as perfect would flatter it and make every comparison meaningless.
